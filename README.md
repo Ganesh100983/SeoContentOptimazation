@@ -6,6 +6,26 @@ Built with **AutoGen** · **OpenAI GPT** · **Streamlit** · **SERP API** · **U
 
 ---
 
+## 📸 Screenshots
+
+### 1. Pipeline in Action – SearchAgent Researching Trending Content
+![Pipeline running – SearchAgent at 10%](docs/screenshots/screenshot_1_pipeline_running.png)
+> The app kicks off the three-agent pipeline. The progress bar and live status log show the **SearchAgent** querying Google, News, and YouTube in real time. The sidebar displays the full agent pipeline: SearchAgent → ContentWriterAgent → SeoOptimizationAgent.
+
+---
+
+### 2. Generated Content – LinkedIn Post with Meta Tags
+![Generated LinkedIn post with meta tags](docs/screenshots/screenshot_2_content_output.png)
+> The **ContentWriterAgent** produces a fully formatted LinkedIn post with viral hooks, numbered takeaways, a CTA question, and trending hashtags. The right panel shows live **Content Stats** (word count, reading time, keyword density) alongside editable **Meta Title** and **Meta Description** fields.
+
+---
+
+### 3. Full Results Dashboard – SEO Score & Content Preview
+![Full results dashboard](docs/screenshots/screenshot_3_results_dashboard.png)
+> The results dashboard shows a complete run: **SEO Score 58/100**, **401 words**, **2 min reading time**, **1.2% keyword density**, generated in **56.73 seconds**. The tabbed interface (Content · Research · SEO Report · Download) gives instant access to every output from the pipeline.
+
+---
+
 ## ✨ Features
 
 | Feature | Description |
